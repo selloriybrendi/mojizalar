@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>mo'jizalar.olamida — Tez buyurtma va namunalar</title>
+  <meta name="theme-color" content="#070b14" />
+  <meta name="description" content="mo'jizalar.olamida — maxsus sovg'alar, tez buyurtma, tayyor ishlar namunalari va mijozlar fikri." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="mo'jizalar.olamida — Tez buyurtma va namunalar" />
+  <meta property="og:description" content="Maxsus sovg'alar, 1 bosishda tez buyurtma, tayyor ishlar namunalari va real otzivlar." />
+  <meta property="og:url" content="https://selloriybrendi.github.io/mojizalar/" />
+  <meta property="og:image" content="https://selloriybrendi.github.io/mojizalar/avatar.jpg" />
+  <style>
+    :root{
+      --bg1:#070b14;--bg2:#10192d;--card:rgba(20,27,45,.72);--card-h:rgba(28,38,62,.86);
+      --bd:rgba(255,255,255,.11);--tx:#f8fafc;--mut:#a3b1cc;
+      --tg:#2aabee;--wa:#25d366;--gr:#a78bfa;--gold:#ffd166;
+    }
+    *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+    body{
+      min-height:100svh;display:flex;align-items:center;justify-content:center;
+      background:
+        radial-gradient(circle at 20% 10%,rgba(255,209,102,.12),transparent 42%),
+        radial-gradient(circle at 80% 15%,rgba(56,189,248,.14),transparent 45%),
+        radial-gradient(circle at 50% 100%,rgba(255,59,92,.10),transparent 55%),
+        linear-gradient(180deg,var(--bg1),var(--bg2));
+      color:var(--tx);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+      padding:36px 16px 24px;line-height:1.4;overflow-x:hidden;position:relative;
+    }
+    #snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
+    .garland{
+      position:fixed;top:0;left:0;right:0;height:44px;pointer-events:none;z-index:2;
+      display:flex;justify-content:space-between;align-items:flex-start;padding:0 12px;
+    }
+    .garland svg{position:absolute;top:0;left:0;width:100%;height:34px}
+    .g-bulb{
+      position:relative;width:10px;height:14px;border-radius:50% 50% 45% 45%;
+      margin-top:10px;animation:blink 1.8s infinite ease-in-out;
+    }
+    .g-bulb:nth-child(odd){margin-top:16px}
+    .wrap{width:100%;max-width:440px;position:relative;z-index:3}
+    .hd{text-align:center;margin-bottom:22px}
+    .story-wrap{
+      position:relative;width:116px;height:116px;margin:0 auto 14px;
+      display:grid;place-items:center;
+    }
+    .story-ring{
+      position:absolute;inset:2px;border-radius:50%;
+      background:conic-gradient(from 0deg,#ff3b5c,#ffd166,#22c55e,#38bdf8,#c084fc,#ff3b5c);
+      animation:spin 6s linear infinite;
+      box-shadow:0 0 24px rgba(255,209,102,.28),0 0 40px rgba(56,189,248,.18);
+    }
+    .story-ring::after{
+      content:"";position:absolute;inset:4px;border-radius:50%;background:var(--bg1);
+    }
+    .story-avatar{
+      position:relative;z-index:2;width:96px;height:96px;border-radius:50%;
+      object-fit:cover;background:#fff;border:2px solid rgba(255,255,255,.9);
+      box-shadow:0 6px 20px rgba(0,0,0,.45);
+    }
+    .story-lights{position:absolute;inset:0;z-index:3;pointer-events:none}
+    .s-dot{
+      position:absolute;top:0;left:0;width:8px;height:8px;margin:-4px;
+      border-radius:50%;animation:blink 1.4s infinite ease-in-out;
+    }
+    h1{font-size:22px;font-weight:750;letter-spacing:-.2px}
+    .ny-pill{
+      display:inline-flex;align-items:center;gap:6px;margin-top:6px;
+      padding:4px 12px;border-radius:999px;font-size:12px;font-weight:600;
+      background:rgba(255,209,102,.12);border:1px solid rgba(255,209,102,.28);
+      color:#fde68a;
+    }
+    .sub{font-size:13.5px;color:var(--mut);margin-top:6px}
+    .list{display:flex;flex-direction:column;gap:12px}
+    .btn{
+      position:relative;overflow:hidden;
+      display:flex;align-items:center;gap:14px;padding:15px 16px;
+      background:var(--card);border:1px solid var(--bd);border-radius:18px;
+      backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+      color:var(--tx);text-decoration:none;
+      transition:transform .12s ease,background .15s ease,border-color .15s ease,box-shadow .15s ease;
+    }
+    .btn:active{transform:scale(.982)}
+    .btn:hover{background:var(--card-h);border-color:rgba(255,255,255,.24)}
+    .btn.hot{
+      border-color:rgba(255,209,102,.42);
+      background:linear-gradient(135deg,rgba(42,171,238,.16),rgba(255,209,102,.08) 60%,var(--card));
+      box-shadow:0 8px 28px rgba(42,171,238,.15);
+    }
+    .ico{width:44px;height:44px;border-radius:13px;display:grid;place-items:center;flex:0 0 44px}
+    .ico.tg{background:rgba(42,171,238,.16);color:var(--tg)}
+    .ico.wa{background:rgba(37,211,102,.16);color:var(--wa)}
+    .ico.gr{background:rgba(167,139,250,.18);color:var(--gr)}
+    .meta{flex:1;min-width:0}
+    .row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+    .ttl{font-size:15.5px;font-weight:650}
+    .bdg{
+      font-size:11px;font-weight:600;padding:2px 8px;border-radius:999px;
+      background:rgba(255,255,255,.08);color:var(--mut);
+    }
+    .btn.hot .bdg{background:rgba(255,209,102,.18);color:#fde68a}
+    .desc{font-size:13px;color:var(--mut);margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .arr{color:var(--mut);flex:0 0 auto}
+    .iab-tip{
+      display:none;margin-top:16px;padding:10px 12px;border-radius:12px;
+      background:rgba(255,255,255,.06);border:1px dashed var(--bd);
+      font-size:12.5px;color:var(--mut);text-align:center;
+    }
+    .ft{margin-top:18px;text-align:center;font-size:12px;color:#7c8aa6}
+    .spark{
+      position:fixed;width:6px;height:6px;border-radius:50%;pointer-events:none;z-index:99;
+      animation:pop .55s ease-out forwards;
+    }
+    @keyframes spin{to{transform:rotate(360deg)}}
+    @keyframes blink{0%,100%{opacity:.45;transform:scale(.88)}50%{opacity:1;transform:scale(1.14)}}
+    @keyframes pop{
+      0%{opacity:1;transform:translate(0,0) scale(1)}
+      100%{opacity:0;transform:translate(var(--dx),var(--dy)) scale(.2)}
+    }
+    @media (prefers-reduced-motion:reduce){
+      .story-ring,.g-bulb,.s-dot{animation:none}
+    }
+  </style>
+</head>
+<body>
+  <canvas id="snow" aria-hidden="true"></canvas>
+
+  <div class="garland" id="garland" aria-hidden="true">
+    <svg viewBox="0 0 400 34" preserveAspectRatio="none">
+      <path d="M0,4 Q100,26 200,8 T400,10" fill="none" stroke="rgba(255,255,255,.18)" stroke-width="1.5"/>
+    </svg>
+  </div>
+
+  <main class="wrap">
+    <header class="hd">
+      <div class="story-wrap">
+        <div class="story-ring" aria-hidden="true"></div>
+        <img class="story-avatar" src="avatar.jpg" alt="mo'jizalar.olamida" width="96" height="96" />
+        <div class="story-lights" id="story-lights" aria-hidden="true"></div>
+      </div>
+      <h1>mo'jizalar.olamida</h1>
+      <div class="ny-pill">✨ Yangi yil shukuhi · Tez javob</div>
+      <p class="sub">Tez buyurtma, namunalar va mijozlar fikri</p>
+    </header>
+
+    <section class="list" aria-label="Aloqa havolalari">
+      <a id="btn-tg-dm" class="btn hot" href="https://t.me/xumble?text=Assalomu%20alaykum%21%20Tez%20buyurtma%20bermoqchi%20edim." rel="noopener">
+        <span class="ico tg" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.6c.3-1.2-.8-2.2-1.9-1.7L2.6 10.2c-1.2.5-1.1 2.2.1 2.6l4.4 1.4 1.7 5.3c.3 1 1.6 1.3 2.3.5l2.5-2.6 4.7 3.5c.9.7 2.2.2 2.4-.9L21.9 4.6zm-5.2 3.3-7.6 6.8-.6 2.8-1-3.3 9.2-6.3z"/></svg>
+        </span>
+        <span class="meta">
+          <span class="row"><span class="ttl">Telegram shaxsiy — Tez buyurtma</span><span class="bdg">1 bosish · Tez javob</span></span>
+          <span class="desc">@xumble ga tayyor xabar bilan yozish</span>
+        </span>
+        <svg class="arr" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 18l6-6-6-6"/></svg>
+      </a>
+
+      <a id="btn-wa-dm" class="btn" href="https://wa.me/998948997795?text=Assalomu%20alaykum%21%20Tez%20buyurtma%20bermoqchi%20edim." rel="noopener">
+        <span class="ico wa" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.8 14.1c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1-.5-.1-1.1-.4-1.9-.7-3.3-1.4-5.4-4.7-5.6-4.9-.2-.2-1.3-1.8-1.3-3.4s.8-2.4 1.1-2.7c.3-.3.7-.4.9-.4h.7c.2 0 .5-.1.8.6.3.7 1 2.4 1.1 2.6.1.2.2.4 0 .7-.1.3-.2.4-.4.6-.2.2-.4.4-.5.6-.2.2-.3.4-.1.7.2.3.9 1.5 2 2.4 1.4 1.2 2.5 1.6 2.9 1.8.3.2.5.1.7-.1.2-.2.9-1 1.1-1.4.2-.3.5-.3.8-.2.3.1 2 .9 2.3 1.1.3.2.6.3.7.4.1.2.1.8-.1 1.5z"/></svg>
+        </span>
+        <span class="meta">
+          <span class="row"><span class="ttl">WhatsApp shaxsiy — Tez-tez buyurtma</span><span class="bdg">To'g'ridan-to'g'ri yozish</span></span>
+          <span class="desc">+998 94 899 77 95</span>
+        </span>
+        <svg class="arr" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 18l6-6-6-6"/></svg>
+      </a>
+
+      <a id="btn-tg-group" class="btn" href="https://t.me/+I8kg11lgvXhiNTdi" rel="noopener">
+        <span class="ico gr" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        </span>
+        <span class="meta">
+          <span class="row"><span class="ttl">Telegram guruh — Namunalar va otzivlar</span><span class="bdg">Ishlar va mijozlar fikri</span></span>
+          <span class="desc">Tayyor ishlar va real fikrlar</span>
+        </span>
+        <svg class="arr" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 18l6-6-6-6"/></svg>
+      </a>
+    </section>
+
+    <p id="iab-tip" class="iab-tip">Ilova ochilmasa, yuqoridagi ⋯ tugmadan brauzerda oching</p>
+    <footer class="ft">🎄 Yangi yil bilan! · 1 bosishda bog'lanish</footer>
+  </main>
+
+  <script>
+    window.__BIO_CONFIG__ = {
+      tgUser: "xumble",
+      waPhone: "998948997795",
+      tgGroupInvite: "I8kg11lgvXhiNTdi",
+      baseText: "Assalomu alaykum! Tez buyurtma bermoqchi edim."
+    };
+
+    (function () {
+      var cfg = window.__BIO_CONFIG__;
+      var params = new URLSearchParams(window.location.search);
+      var refRaw = params.get("r") || params.get("utm_source") || "";
+      var ref = refRaw.replace(/[^a-zA-Z0-9_-]/g, "").slice(0, 24);
+      try {
+        if (ref) sessionStorage.setItem("bio_ref", ref);
+        else ref = (sessionStorage.getItem("bio_ref") || "").replace(/[^a-zA-Z0-9_-]/g, "").slice(0, 24);
+      } catch (e) {}
+      var msg = ref ? (cfg.baseText + " [" + ref + "]") : cfg.baseText;
+      var enc = encodeURIComponent(msg);
+
+      var tgWeb = "https://t.me/" + cfg.tgUser + "?text=" + enc;
+      var tgApp = "tg://resolve?domain=" + cfg.tgUser + "&text=" + enc;
+      var waWeb = "https://wa.me/" + cfg.waPhone + "?text=" + enc;
+      var grWeb = "https://t.me/+" + cfg.tgGroupInvite;
+      var grApp = "tg://join?invite=" + cfg.tgGroupInvite;
+
+      var btnTg = document.getElementById("btn-tg-dm");
+      var btnWa = document.getElementById("btn-wa-dm");
+      var btnGr = document.getElementById("btn-tg-group");
+      if (btnTg) btnTg.href = tgWeb;
+      if (btnWa) btnWa.href = waWeb;
+      if (btnGr) btnGr.href = grWeb;
+
+      if (window.location.search && window.history && window.history.replaceState) {
+        try {
+          window.history.replaceState({}, document.title, window.location.pathname + window.location.hash);
+        } catch (e) {}
+      }
+
+      var ua = navigator.userAgent || "";
+      var isMobile = /Android|iPhone|iPad|iPod/i.test(ua);
+      if (/Instagram|FBAN|FB_IAB/i.test(ua)) {
+        var tip = document.getElementById("iab-tip");
+        if (tip) tip.style.display = "block";
+      }
+
+      var palette = ["#ff3b5c", "#ffd166", "#22c55e", "#38bdf8", "#c084fc"];
+      var garland = document.getElementById("garland");
+      if (garland) {
+        for (var g = 0; g < 11; g++) {
+          var b = document.createElement("span");
+          var gc = palette[g % palette.length];
+          b.className = "g-bulb";
+          b.style.background = gc;
+          b.style.boxShadow = "0 0 12px " + gc;
+          b.style.animationDelay = (g * 0.16) + "s";
+          garland.appendChild(b);
+        }
+      }
+
+      var lights = document.getElementById("story-lights");
+      if (lights) {
+        for (var i = 0; i < 12; i++) {
+          var d = document.createElement("span");
+          var c = palette[i % palette.length];
+          var rad = (i * 30 * Math.PI) / 180;
+          d.className = "s-dot";
+          d.style.background = c;
+          d.style.boxShadow = "0 0 10px " + c + ",0 0 18px " + c;
+          d.style.left = (58 + 56 * Math.cos(rad)).toFixed(1) + "px";
+          d.style.top = (58 + 56 * Math.sin(rad)).toFixed(1) + "px";
+          d.style.animationDelay = (i * 0.12) + "s";
+          lights.appendChild(d);
+        }
+      }
+
+      function burst(x, y) {
+        for (var k = 0; k < 8; k++) {
+          var s = document.createElement("span");
+          var ang = (Math.PI * 2 * k) / 8;
+          var dist = 26 + Math.random() * 24;
+          s.className = "spark";
+          s.style.left = x + "px";
+          s.style.top = y + "px";
+          s.style.background = palette[k % palette.length];
+          s.style.setProperty("--dx", (Math.cos(ang) * dist).toFixed(1) + "px");
+          s.style.setProperty("--dy", (Math.sin(ang) * dist).toFixed(1) + "px");
+          document.body.appendChild(s);
+          setTimeout((function (el) { return function () { el.remove(); }; })(s), 560);
+        }
+      }
+
+      [btnTg, btnWa, btnGr].forEach(function (el) {
+        if (!el) return;
+        el.addEventListener("click", function (e) {
+          var r = el.getBoundingClientRect();
+          burst(e.clientX || (r.left + r.width / 2), e.clientY || (r.top + r.height / 2));
+        });
+      });
+
+      function openDeepLink(appUrl, webUrl, e) {
+        if (!isMobile) return;
+        e.preventDefault();
+        var left = false;
+        var onHide = function () {
+          if (document.hidden || document.visibilityState === "hidden") left = true;
+        };
+        document.addEventListener("visibilitychange", onHide, { once: true });
+        window.addEventListener("pagehide", function () { left = true; }, { once: true });
+        window.location.href = appUrl;
+        setTimeout(function () {
+          if (!left) window.location.href = webUrl;
+        }, 800);
+      }
+
+      if (btnTg) btnTg.addEventListener("click", function (e) { openDeepLink(tgApp, tgWeb, e); });
+      if (btnGr) btnGr.addEventListener("click", function (e) { openDeepLink(grApp, grWeb, e); });
+
+      var canvas = document.getElementById("snow");
+      var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (canvas && !reduce) {
+        var ctx = canvas.getContext("2d");
+        var w = 0, h = 0, flakes = [];
+        function resize() {
+          w = canvas.width = window.innerWidth;
+          h = canvas.height = window.innerHeight;
+        }
+        resize();
+        window.addEventListener("resize", resize);
+        for (var f = 0; f < 35; f++) {
+          flakes.push({
+            x: Math.random() * w,
+            y: Math.random() * h,
+            r: 1.2 + Math.random() * 2.4,
+            s: 0.45 + Math.random() * 1.1,
+            d: Math.random() * Math.PI * 2
+          });
+        }
+        function tick() {
+          if (!document.hidden && ctx) {
+            ctx.clearRect(0, 0, w, h);
+            ctx.fillStyle = "rgba(255,255,255,.72)";
+            ctx.beginPath();
+            for (var j = 0; j < flakes.length; j++) {
+              var p = flakes[j];
+              p.y += p.s;
+              p.x += Math.sin(p.d + p.y * 0.015) * 0.4;
+              if (p.y > h) { p.y = -4; p.x = Math.random() * w; }
+              ctx.moveTo(p.x, p.y);
+              ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+            }
+            ctx.fill();
+          }
+          requestAnimationFrame(tick);
+        }
+        requestAnimationFrame(tick);
+      }
+    })();
+  </script>
+</body>
+</html>
